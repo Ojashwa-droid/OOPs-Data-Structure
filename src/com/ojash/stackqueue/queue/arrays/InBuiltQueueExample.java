@@ -1,4 +1,4 @@
-package com.ojash.stackqueue.queue;
+package com.ojash.stackqueue.queue.arrays;
 
 import java.util.Deque;
 import java.util.LinkedList;

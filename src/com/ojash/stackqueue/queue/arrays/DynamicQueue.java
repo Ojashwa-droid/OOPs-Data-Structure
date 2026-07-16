@@ -1,4 +1,4 @@
-package com.ojash.stackqueue.queue;
+package com.ojash.stackqueue.queue.arrays;
 
 public non-sealed class DynamicQueue extends CircularQueue {
     private final static int GROWTH_FACTOR = 2;

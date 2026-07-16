@@ -1,4 +1,4 @@
-package com.ojash.stackqueue.queue;
+package com.ojash.stackqueue.queue.arrays;
 
 public class Test {
     public static void main(String[] args) {

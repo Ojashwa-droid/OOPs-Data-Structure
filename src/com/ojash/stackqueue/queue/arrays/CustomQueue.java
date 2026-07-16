@@ -1,4 +1,6 @@
-package com.ojash.stackqueue.queue;
+package com.ojash.stackqueue.queue.arrays;
+
+import com.ojash.stackqueue.queue.CustomQueueException;
 
 import java.util.Arrays;
 

@@ -1,4 +1,4 @@
-package com.ojash.stackqueue.stack;
+package com.ojash.stackqueue.stack.arrays;
 
 import java.util.Stack;
 
